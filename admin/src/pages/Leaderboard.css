@@ -1,0 +1,64 @@
+.leaderboard {
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin: 20px 0 20px 250px;
+  max-width: 1300px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.leaderboard h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+.leaderboard table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* Table header */
+.leaderboard thead {
+  background: #2563eb;
+  color: #fff;
+}
+
+.leaderboard th {
+  text-align: left;
+  padding: 12px 15px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Table rows */
+.leaderboard td {
+  padding: 12px 15px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Zebra effect */
+.leaderboard tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+/* Hover effect */
+.leaderboard tbody tr:hover {
+  background: #f3f4f6;
+  transition: background 0.2s ease;
+}
+
+/* Empty state */
+.leaderboard .empty-row td {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  color: #6b7280;
+}

@@ -1,0 +1,92 @@
+.marks-table-container {
+  padding: 30px;
+  margin-left: 250px;
+  min-height: 100vh;
+}
+
+.marks-table-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 24px;
+}
+
+.marks-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.marks-table th{
+    border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  font-size: 15px;
+} 
+.marks-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.marks-table th {
+  background: #1e63e9;
+  color: white;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.marks-table tr:nth-child(even) {
+  background: #f8faff;
+}
+
+.marks-table tr:hover {
+  background: #eef5ff;
+}
+
+.marks-table input {
+  width: 90px;
+  padding: 6px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.marks-table input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.5);
+  outline: none;
+}
+
+.submit-btn {
+  margin-top: 25px;
+  padding: 12px 30px;
+  background: #007bff;
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.submit-btn:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* 🔹 NEW: Split styling after 2nd event column */
+.split-column {
+  border-right: 3px solid #333 !important;
+}
